@@ -1,0 +1,178 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0b0f1f;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 25px;
+  background: linear-gradient(90deg, #8e44ad, #2c3e50);
+  border-bottom: 3px solid #f1c40f;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin-top: 10px;
+  color: #ddd;
+  font-size: 1.05rem;
+}
+
+.player-panel {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  background: #111a33;
+  border-bottom: 2px solid #f1c40f;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: #1c2a52;
+  border: 2px solid #2980b9;
+  padding: 12px 18px;
+  border-radius: 12px;
+  text-align: center;
+  min-width: 130px;
+  margin: 8px;
+}
+
+.stat-box h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #f1c40f;
+}
+
+.stat-box p {
+  margin: 8px 0 0 0;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.game-area {
+  max-width: 950px;
+  margin: auto;
+  padding: 25px;
+}
+
+.mission-box {
+  background: #1e272e;
+  padding: 20px;
+  border-left: 8px solid #27ae60;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.question-box {
+  background: #16213e;
+  padding: 20px;
+  border-left: 8px solid #2980b9;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+#categoryLabel {
+  margin-top: 0;
+  color: #f1c40f;
+}
+
+#questionText {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.choices-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.choice-btn {
+  background: #f1c40f;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.choice-btn:hover {
+  background: #ffe066;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.buttons button {
+  padding: 12px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#startBtn {
+  background: #27ae60;
+  color: white;
+}
+
+#skipBtn {
+  background: #e67e22;
+  color: white;
+}
+
+#resetBtn {
+  background: #c0392b;
+  color: white;
+}
+
+#startBtn:hover {
+  background: #2ecc71;
+}
+
+#skipBtn:hover {
+  background: #f39c12;
+}
+
+#resetBtn:hover {
+  background: #e74c3c;
+}
+
+#skipBtn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.feedback-box {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  display: none;
+}
+
+.feedback-correct {
+  display: block;
+  background: #e8fff7;
+  color: #111;
+  border-left: 8px solid #27ae60;
+}
+
+.feedback-wrong {
+  display: block;
+  background: #ffecec;
+  color: #111;
+  border-left: 8px solid #c0392b;
+}
